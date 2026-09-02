@@ -27,3 +27,33 @@ Pendant une tâche, Claude scanne les skills disponibles pour trouver les corres
 ## Contribuez !
 
 Ce projet est collaboratif. N'hésitez pas à proposer de nouveaux skills, améliorations ou bonnes pratiques pour enrichir la communauté.
+
+## Contenu du dépôt
+
+### Skills
+
+| Skill | Description |
+|-------|-------------|
+| `architecting-backend` | Architecture hexagonale, DDD, SOLID, clean code et détection de code smells côté backend |
+| `domain-driven-design` | Référence DDD stratégique et tactique : bounded contexts, agrégats, value objects, domain events |
+| `react-clean-architecture` | Clean Architecture pour React Web (TypeScript + Vite) : Core / Infrastructure / UI, ports & adapters, Result pattern |
+| `react-conventions` | Conventions de code React et React Native avec TypeScript : nommage, props, hooks, accessibilité, performance |
+| `security-guardian` | Audit de sécurité applicative : OWASP Top 10, authentification, autorisation, cryptographie, gestion des secrets |
+
+### Commandes
+
+| Commande | Description |
+|----------|-------------|
+| `/commit` | Crée un commit git en suivant les Conventional Commits, avec l'ID de ticket extrait de la branche |
+| `/inspect` | Lance une inspection qualité sur les fichiers modifiés non commités (rapport noté sur 10) |
+
+### Installation
+
+```bash
+# Skills
+cp -r architecting-backend domain-driven-design react-clean-architecture \
+      react-conventions security-guardian ~/.claude/skills/
+
+# Commandes
+cp commands/*.md ~/.claude/commands/
+```
